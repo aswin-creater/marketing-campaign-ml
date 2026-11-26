@@ -1,0 +1,5 @@
+Customer_Cluster,Customers,Mean_Income,Mean_Age,Mean_Spend,Mean_Purchases,Mean_Recency,Campaign_Response_Rate
+0,602,30178.06,36.11,123.22,6.37,48.83,0.12
+1,483,41217.6,49.21,142.95,6.89,48.31,0.09
+2,523,78199.75,44.9,1375.82,19.09,49.09,0.3
+3,632,60218.5,51.02,781.99,17.31,50.0,0.1

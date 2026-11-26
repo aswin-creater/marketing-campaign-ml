@@ -1,0 +1,189 @@
+{
+  "dataset_rows": 2240,
+  "dataset_columns": 34,
+  "response_counts": {
+    "0": 1906,
+    "1": 334
+  },
+  "test_metrics": {
+    "Logistic Regression": {
+      "Accuracy": 0.8236607142857143,
+      "Precision": 0.4482758620689655,
+      "Recall": 0.7761194029850746,
+      "F1": 0.5683060109289617,
+      "ROC_AUC": 0.9002820542954518,
+      "Confusion_Matrix": [
+        [
+          317,
+          64
+        ],
+        [
+          15,
+          52
+        ]
+      ],
+      "Classification_Report": "              precision    recall  f1-score   support\n\n           0       0.95      0.83      0.89       381\n           1       0.45      0.78      0.57        67\n\n    accuracy                           0.82       448\n   macro avg       0.70      0.80      0.73       448\nweighted avg       0.88      0.82      0.84       448\n"
+    },
+    "KNN": {
+      "Accuracy": 0.8816964285714286,
+      "Precision": 0.7058823529411765,
+      "Recall": 0.3582089552238806,
+      "F1": 0.4752475247524752,
+      "ROC_AUC": 0.8070866141732285,
+      "Confusion_Matrix": [
+        [
+          371,
+          10
+        ],
+        [
+          43,
+          24
+        ]
+      ],
+      "Classification_Report": "              precision    recall  f1-score   support\n\n           0       0.90      0.97      0.93       381\n           1       0.71      0.36      0.48        67\n\n    accuracy                           0.88       448\n   macro avg       0.80      0.67      0.70       448\nweighted avg       0.87      0.88      0.86       448\n"
+    },
+    "Gradient Boosting": {
+      "Accuracy": 0.8950892857142857,
+      "Precision": 0.7631578947368421,
+      "Recall": 0.43283582089552236,
+      "F1": 0.5523809523809524,
+      "ROC_AUC": 0.9040819524425118,
+      "Confusion_Matrix": [
+        [
+          372,
+          9
+        ],
+        [
+          38,
+          29
+        ]
+      ],
+      "Classification_Report": "              precision    recall  f1-score   support\n\n           0       0.91      0.98      0.94       381\n           1       0.76      0.43      0.55        67\n\n    accuracy                           0.90       448\n   macro avg       0.84      0.70      0.75       448\nweighted avg       0.89      0.90      0.88       448\n"
+    }
+  },
+  "cross_validation_5fold": {
+    "Logistic Regression": {
+      "test_accuracy": 0.8236644309923593,
+      "test_precision": 0.44864896841953994,
+      "test_recall": 0.7976240391334731,
+      "test_f1": 0.5741522963040925,
+      "test_roc_auc": 0.8973508150897572
+    },
+    "KNN": {
+      "test_accuracy": 0.8671947215262756,
+      "test_precision": 0.6056333965544491,
+      "test_recall": 0.32578616352201256,
+      "test_f1": 0.41924183410363425,
+      "test_roc_auc": 0.8323979562612411
+    },
+    "Gradient Boosting": {
+      "test_accuracy": 0.8861564557040819,
+      "test_precision": 0.6933534665516838,
+      "test_recall": 0.42299091544374556,
+      "test_f1": 0.5240002325040688,
+      "test_roc_auc": 0.8973352350185013
+    }
+  },
+  "cluster_summary": [
+    {
+      "Customer_Cluster": 0,
+      "Customers": 602,
+      "Mean_Income": 30178.06,
+      "Mean_Age": 36.11,
+      "Mean_Spend": 123.22,
+      "Mean_Purchases": 6.37,
+      "Mean_Recency": 48.83,
+      "Campaign_Response_Rate": 0.12
+    },
+    {
+      "Customer_Cluster": 1,
+      "Customers": 483,
+      "Mean_Income": 41217.6,
+      "Mean_Age": 49.21,
+      "Mean_Spend": 142.95,
+      "Mean_Purchases": 6.89,
+      "Mean_Recency": 48.31,
+      "Campaign_Response_Rate": 0.09
+    },
+    {
+      "Customer_Cluster": 2,
+      "Customers": 523,
+      "Mean_Income": 78199.75,
+      "Mean_Age": 44.9,
+      "Mean_Spend": 1375.82,
+      "Mean_Purchases": 19.09,
+      "Mean_Recency": 49.09,
+      "Campaign_Response_Rate": 0.3
+    },
+    {
+      "Customer_Cluster": 3,
+      "Customers": 632,
+      "Mean_Income": 60218.5,
+      "Mean_Age": 51.02,
+      "Mean_Spend": 781.99,
+      "Mean_Purchases": 17.31,
+      "Mean_Recency": 50.0,
+      "Campaign_Response_Rate": 0.1
+    }
+  ],
+  "feature_columns": [
+    "Education",
+    "Marital_Status",
+    "Income",
+    "Kidhome",
+    "Teenhome",
+    "Recency",
+    "MntWines",
+    "MntFruits",
+    "MntMeatProducts",
+    "MntFishProducts",
+    "MntSweetProducts",
+    "MntGoldProds",
+    "NumDealsPurchases",
+    "NumWebPurchases",
+    "NumCatalogPurchases",
+    "NumStorePurchases",
+    "NumWebVisitsMonth",
+    "AcceptedCmp3",
+    "AcceptedCmp4",
+    "AcceptedCmp5",
+    "AcceptedCmp1",
+    "AcceptedCmp2",
+    "Complain",
+    "Age_2014",
+    "Customer_Tenure_Days",
+    "Total_Spend",
+    "Total_Purchases"
+  ],
+  "numeric_columns": [
+    "Income",
+    "Kidhome",
+    "Teenhome",
+    "Recency",
+    "MntWines",
+    "MntFruits",
+    "MntMeatProducts",
+    "MntFishProducts",
+    "MntSweetProducts",
+    "MntGoldProds",
+    "NumDealsPurchases",
+    "NumWebPurchases",
+    "NumCatalogPurchases",
+    "NumStorePurchases",
+    "NumWebVisitsMonth",
+    "AcceptedCmp3",
+    "AcceptedCmp4",
+    "AcceptedCmp5",
+    "AcceptedCmp1",
+    "AcceptedCmp2",
+    "Complain",
+    "Age_2014",
+    "Customer_Tenure_Days",
+    "Total_Spend",
+    "Total_Purchases"
+  ],
+  "categorical_columns": [
+    "Education",
+    "Marital_Status"
+  ]
+}
